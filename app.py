@@ -299,6 +299,8 @@ def render_mermaid(code: str):
         </div>
         <script type="module">
             import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+import utils.transport
+import utils.session
             mermaid.initialize({{
                 startOnLoad: true,
                 theme: 'dark',

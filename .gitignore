@@ -1,14 +1,17 @@
 # --- TITAN SUITE GITIGNORE ---
-.env
 *.db
 database/
 outputs/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-.vscode/
 .idea/
 *.joblib
 *.pkl
 node_modules/
 EOF
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
